@@ -30,15 +30,17 @@
 			<version>3.3.1</version>
 			<optional>true</optional>
 		</dependency>
+		<!-- The build uses Ant/Ivy: the Jackson versions that ship come from
+		     src/plugin/typo3-sitehash/ivy.xml. Keep these in sync with it. -->
 		<dependency>
 			<groupId>com.fasterxml.jackson.core</groupId>
 			<artifactId>jackson-core</artifactId>
-			<version>2.18.8</version>
+			<version>2.18.11</version>
 		</dependency>
 		<dependency>
 			<groupId>com.fasterxml.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
-			<version>2.22.1</version>
+			<version>2.18.11</version>
 		</dependency>
 		<dependency>
 			<groupId>junit</groupId>
